@@ -1,0 +1,79 @@
+/* Estilo general de la página */
+body {
+    font-family: Arial;
+    font-size: 16px;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+}
+
+/* Fabricantes */
+.fabricante {
+    background-color: #003366;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+}
+
+/* Modelos */
+.modelo {
+    background-color: #336699;
+    color: white;
+    font-weight: bold;
+    padding: 6px;
+}
+
+/* Datos de los vehículos */
+.color {
+    background-color: lightgray;
+    padding: 5px;
+}
+
+/* Contadores */
+.cuenta {
+    font-style: italic;
+    border-top: 1px solid gray;
+    padding: 5px;
+}
+/* Tabla principal */
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+/* Encabezados de la tabla */
+th {
+    background-color: #003366;
+    color: white;
+    padding: 10px;
+}
+
+/* Celdas de la tabla */
+td {
+    border: 1px solid #cccccc;
+    padding: 8px;
+    text-align: center;
+}
+
+/* Filas alternas */
+tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+.cuenta {
+    background-color: #f2f2f2;
+    color: #333333;
+    font-style: italic;
+    text-align: left;
+    padding: 8px;
+}
+
+
+tr:last-child td {
+    background-color: #003366;
+    color: white;
+    font-weight: bold;
+}
